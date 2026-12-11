@@ -1,0 +1,12 @@
+.venv/
+.env
+data/raw/
+data/curated/pdfs/
+outputs/*
+!outputs/parser_comparison.md
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+data/analytics.duckdb
+*.duckdb.wal

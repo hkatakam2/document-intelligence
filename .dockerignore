@@ -1,0 +1,10 @@
+.venv/
+.git/
+data/raw/
+data/curated/pdfs/
+outputs/
+.pytest_cache/
+__pycache__/
+*.pyc
+.env
+.DS_Store
