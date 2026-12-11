@@ -1,0 +1,203 @@
+{
+  "total_profiled_pdfs": 509,
+  "selected_count": 20,
+  "bucket_counts": {
+    "scanned_or_messy": 0,
+    "short_digital": 5,
+    "medium_digital": 9,
+    "long_digital": 6
+  },
+  "field_positive_counts": {
+    "agreement_date": 17,
+    "effective_date": 14,
+    "expiration_date": 15,
+    "parties": 19,
+    "governing_law": 16,
+    "renewal_term": 14,
+    "non_compete": 13,
+    "cap_on_liability": 14,
+    "uncapped_liability": 14
+  },
+  "documents": [
+    {
+      "filename": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "bucket": "short_digital",
+      "contract_type": "Strategic Alliance",
+      "page_count": 7,
+      "chars_per_page": 7330.2,
+      "file_size_kb": 81.4,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement.pdf",
+      "bucket": "short_digital",
+      "contract_type": "Endorsement",
+      "page_count": 2,
+      "chars_per_page": 3547.0,
+      "file_size_kb": 41.9,
+      "positive_field_count": 1
+    },
+    {
+      "filename": "SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement.pdf",
+      "bucket": "short_digital",
+      "contract_type": "Affiliate_Agreements",
+      "page_count": 4,
+      "chars_per_page": 4538.0,
+      "file_size_kb": 79.4,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3.pdf",
+      "bucket": "short_digital",
+      "contract_type": "Franchise",
+      "page_count": 1,
+      "chars_per_page": 2965.0,
+      "file_size_kb": 110.7,
+      "positive_field_count": 1
+    },
+    {
+      "filename": "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT.PDF",
+      "bucket": "short_digital",
+      "contract_type": "Sponsorship",
+      "page_count": 2,
+      "chars_per_page": 4034.0,
+      "file_size_kb": 45.4,
+      "positive_field_count": 8
+    },
+    {
+      "filename": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "License_Agreements",
+      "page_count": 10,
+      "chars_per_page": 3385.4,
+      "file_size_kb": 172.4,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "Development",
+      "page_count": 11,
+      "chars_per_page": 1345.8,
+      "file_size_kb": 207.9,
+      "positive_field_count": 1
+    },
+    {
+      "filename": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "Distributor",
+      "page_count": 18,
+      "chars_per_page": 3062.2,
+      "file_size_kb": 187.1,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT.PDF",
+      "bucket": "medium_digital",
+      "contract_type": "IP",
+      "page_count": 20,
+      "chars_per_page": 3178.2,
+      "file_size_kb": 168.0,
+      "positive_field_count": 2
+    },
+    {
+      "filename": "CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement.PDF",
+      "bucket": "medium_digital",
+      "contract_type": "Collaboration",
+      "page_count": 9,
+      "chars_per_page": 1872.2,
+      "file_size_kb": 115.6,
+      "positive_field_count": 3
+    },
+    {
+      "filename": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "bucket": "long_digital",
+      "contract_type": "Strategic Alliance",
+      "page_count": 32,
+      "chars_per_page": 3121.8,
+      "file_size_kb": 202.5,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1.pdf",
+      "bucket": "long_digital",
+      "contract_type": "Agency Agreements",
+      "page_count": 34,
+      "chars_per_page": 2457.6,
+      "file_size_kb": 230.0,
+      "positive_field_count": 3
+    },
+    {
+      "filename": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement.pdf",
+      "bucket": "long_digital",
+      "contract_type": "Promotion",
+      "page_count": 60,
+      "chars_per_page": 1242.0,
+      "file_size_kb": 400.4,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT .PDF",
+      "bucket": "long_digital",
+      "contract_type": "Marketing",
+      "page_count": 88,
+      "chars_per_page": 1151.8,
+      "file_size_kb": 327.4,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement1.pdf",
+      "bucket": "long_digital",
+      "contract_type": "License_Agreements",
+      "page_count": 45,
+      "chars_per_page": 3597.4,
+      "file_size_kb": 570.0,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "Co_Branding",
+      "page_count": 9,
+      "chars_per_page": 3127.8,
+      "file_size_kb": 107.1,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT.PDF",
+      "bucket": "long_digital",
+      "contract_type": "Hosting",
+      "page_count": 30,
+      "chars_per_page": 5786.8,
+      "file_size_kb": 158.7,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "Co_Branding",
+      "page_count": 13,
+      "chars_per_page": 5912.2,
+      "file_size_kb": 137.8,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "Co_Branding",
+      "page_count": 10,
+      "chars_per_page": 6043.4,
+      "file_size_kb": 134.8,
+      "positive_field_count": 9
+    },
+    {
+      "filename": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement.pdf",
+      "bucket": "medium_digital",
+      "contract_type": "Co_Branding",
+      "page_count": 17,
+      "chars_per_page": 5683.2,
+      "file_size_kb": 172.8,
+      "positive_field_count": 9
+    }
+  ]
+}
